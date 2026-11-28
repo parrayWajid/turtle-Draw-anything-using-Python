@@ -1,0 +1,32 @@
+import turtle
+
+screen = turtle.Screen()
+pen = turtle.Turtle()
+
+pen.color("red")
+pen.speed(20)
+
+for x in range(500):
+    pen.forward(x * 3)
+    pen.right(50)
+
+turtle.done()
+
+  
+
+### 🐢 Turtle Graphics – Blue Spiral
+
+**Module:** `turtle` (Python standard library)
+
+**Description:** Draws a blue geometric spiral using repeated forward movements and 91-degree turns.
+
+**Concepts used:**
+- Importing modules
+- Creating objects
+- Loops (`for` and `range`)
+- Variables
+- Object methods
+
+**Run:** `python turtle_spiral.py`
+
+**Note:** Requires a Python environment with graphical window support.
